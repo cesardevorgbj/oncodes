@@ -1,0 +1,182 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(120deg, #0a0a0a, #111);
+    color: #f1f1f1;
+}
+
+/* HEADER */
+header {
+    min-height: 100vh;
+    padding: 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 15px;
+}
+
+header h1 {
+    font-size: 4rem;
+    font-weight: 800;
+}
+
+header h2 {
+    font-weight: 300;
+    color: #aaa;
+}
+
+header svg {
+    width: 32px;
+    height: 32px;
+    cursor: pointer;
+    opacity: 0.7;
+}
+
+header button {
+    width: 200px;
+    padding: 15px;
+    margin-top: 10px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    background: #00ff99;
+    color: #000;
+    transition: 0.3s;
+}
+
+.me {
+    cursor: pointer;
+    align-self: center;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #00ff99;
+
+    transition: 
+        transform 0.5s ease-in-out,
+        box-shadow 0.5s ease-in-out;
+}
+
+header button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(0,255,153,0.3);
+}
+
+/* SECTIONS */
+section {
+    padding: 80px 60px;
+}
+
+/* EXPLORER */
+#explorer {
+    display: none;
+    animation: fade 0.6s ease;
+}
+
+.início h1 {
+    font-size: 2.5rem;
+}
+
+.sonho {
+    margin-top: 15px;
+    background: #1a1a1a;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.oque_vendemos {
+    margin-top: 60px;
+}
+
+.oque_vendemos h2 {
+    cursor: pointer;
+    color: #00ff99;
+    margin-bottom: 10px;
+}
+
+.oque_vendemos button {
+    margin-top: 15px;
+    padding: 12px 20px;
+    border-radius: 8px;
+    border: none;
+    background: #00ff99;
+    color: #000;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* FUNCIONALIDADES */
+#funcionalidades-explorer {
+    background: #0f0f0f;
+}
+
+.list_functions ul {
+    margin-top: 20px;
+}
+
+.list_functions li {
+    margin: 10px 0;
+    list-style: none;
+    padding-left: 15px;
+    border-left: 3px solid #00ff99;
+}
+
+/* PRODUTOS */
+#produtos {
+    background: #111;
+}
+
+.vender {
+    background: #1a1a1a;
+    padding: 30px;
+    border-radius: 15px;
+    margin-bottom: 40px;
+}
+
+.vender button {
+    margin-top: 15px;
+    padding: 12px 20px;
+    border-radius: 8px;
+    border: none;
+    background: #00ff99;
+    color: #000;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.produtos {
+    text-align: center;
+    opacity: 0.7;
+}
+
+/* ANIMAÇÃO */
+@keyframes fade {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2.8rem;
+    }
+
+    section {
+        padding: 60px 30px;
+    }
+}
